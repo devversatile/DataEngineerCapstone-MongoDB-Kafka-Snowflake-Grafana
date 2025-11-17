@@ -1,0 +1,19 @@
+{
+  "name": "snowflake-sink",
+  "config": {
+    "connector.class": "com.snowflake.kafka.connector.SnowflakeSinkConnector",
+    "tasks.max": "1",
+
+    "topics": "mongo.resumes.bids,mongo.resumes.users",
+
+    "snowflake.url.name": "",
+    "snowflake.user.name": "",
+    "snowflake.private.key": "",
+    "snowflake.database.name": "RESUMES",
+    "snowflake.schema.name": "PUBLIC",
+
+    "buffer.count.records": "1000",
+    "buffer.size.bytes": "5000000",
+    "buffer.flush.time": "60"
+  }
+}

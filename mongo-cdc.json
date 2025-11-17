@@ -1,0 +1,21 @@
+{
+  "name": "mongo-cdc",
+  "config": {
+    "connector.class": "io.debezium.connector.mongodb.MongoDbConnector",
+    "tasks.max": "1",
+
+    "mongodb.connection.string": "",
+    
+    "mongodb.user": "",
+    "mongodb.password": "",
+
+    "mongodb.ssl.enabled": "true",
+
+    "mongodb.name": "mongo_server", 
+    "database.include.list": "resumes",
+    "collection.include.list": "resumes.bids,resumes.users",
+
+    "topic.prefix": "mongo",
+    "poll.interval.ms": "1000"
+  }
+}
